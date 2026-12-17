@@ -1,4 +1,4 @@
-import mongoose,{schema} from "mongoose"; // default and names export as per their use
+import mongoose,{Schema} from "mongoose"; // default and names export as per their use
 import jwt from "jsonwebtoken";
 import bcrypt from "bcrypt";
 const userSchema=new Schema({
